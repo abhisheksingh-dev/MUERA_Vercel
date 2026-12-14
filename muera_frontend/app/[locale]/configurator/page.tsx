@@ -1,6 +1,10 @@
 import { getTranslations } from "next-intl/server";
+import PartnerStoresSection from "@/components/PartnerStoresSection";
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
+
+// Store details and partner stores are edited in the admin; refresh every 5 minutes.
+export const revalidate = 300;
 
 export default async function ConfiguratorPage({
   params,
@@ -142,6 +146,8 @@ export default async function ConfiguratorPage({
           </div>
         </div>
       </section>
+
+      <PartnerStoresSection locale={locale} tone="white" />
 
       <section
         className="section"

@@ -4,7 +4,7 @@ import { usePathname } from "@/i18n/navigation";
 import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { useCart } from "@/context/CartContext";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import LanguageSwitcher from "./LanguageSwitcher";
 
 function CartIcon({ count }: { count: number }) {
@@ -17,6 +17,18 @@ function CartIcon({ count }: { count: number }) {
         <circle cx="14" cy="17" r="1" />
       </svg>
       {count > 0 && <span className="nav__cart-badge">{count > 9 ? "9+" : count}</span>}
+    </Link>
+  );
+}
+
+function AccountIcon() {
+  const t = useTranslations("nav");
+  return (
+    <Link href="/account" className="nav__cart" aria-label={t("account")} id="nav-account">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
+        <circle cx="10" cy="7" r="3.5" />
+        <path d="M3 18c.8-3.4 3.6-5.5 7-5.5s6.2 2.1 7 5.5" />
+      </svg>
     </Link>
   );
 }
@@ -35,6 +47,7 @@ export default function Navigation() {
     { label: t("journal"), href: "/blog" },
     { label: t("about"), href: "/about" },
     { label: t("contact"), href: "/contact" },
+    { label: t("aiAssist") || "AI Assist", href: "/ai-assist" },
     { label: t("configurator"), href: "/configurator" },
   ];
 
@@ -80,6 +93,7 @@ export default function Navigation() {
             <LanguageSwitcher />
           </li>
           <li className="nav__actions">
+            {!mobileOpen && <AccountIcon />}
             {!mobileOpen && <CartIcon count={totalItems} />}
             <Link href="/configurator" className="btn btn--nav-cta" id="nav-cta">
               {commonT("createYourSuit")}
@@ -88,6 +102,7 @@ export default function Navigation() {
         </ul>
 
         <div className="nav__right-mobile">
+          <AccountIcon />
           <CartIcon count={totalItems} />
           <button
             className="nav__mobile-toggle"
