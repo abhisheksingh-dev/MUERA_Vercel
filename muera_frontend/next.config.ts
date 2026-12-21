@@ -31,7 +31,13 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'res-configurator.mirrorsize.com',
-      }
+      },
+      // Image URLs pasted into the admin can come from any site; an unknown host would
+      // otherwise crash the whole page.
+      {
+        protocol: 'https',
+        hostname: '**',
+      },
     ],
   },
 };

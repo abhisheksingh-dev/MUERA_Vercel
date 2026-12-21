@@ -39,7 +39,7 @@
     "privacy": "Privacy",
     "styleGuide": "Style Guide",
     "footerNav": "Footer navigation",
-    "copyright": "crafted in Switzerland · © {year} MUERA"
+    "copyright": "© {year} MUERA"
   },
   "home": {
     "title": "MUERA — Perfect Fit. Without Complexity.",
@@ -76,7 +76,6 @@
     "ctaTitle": "Start your suit",
     "ctaText": "Create your personalized suit in minutes.",
     "valueBadge": "Mueller Bespoke",
-    "valueBadgeSub": "crafted in Switzerland",
     "heroImageAlt": "Man in a perfectly tailored MUERA suit",
     "valueImageAlt": "MUERA by Mueller Bespoke — suit interior label"
   },
