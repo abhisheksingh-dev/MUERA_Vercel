@@ -68,10 +68,27 @@ export async function POST(request: Request) {
       const charge = event.data.object as Stripe.Charge;
       const piId = typeof charge.payment_intent === "string" ? charge.payment_intent : charge.payment_intent?.id;
       if (piId) {
-        await supabase
+        // Refunds are made in the Stripe dashboard; mirror them on the order.
+        // Stock is not put back automatically — a refund doesn't always mean the item came back.
+        const refunded = Math.round(charge.amount_refunded) / 100;
+        const full = charge.refunded;
+        const { data: order } = await supabase
           .from("orders")
-          .update({ stripe_payment_status: charge.refunded ? "refunded" : "partially_refunded" })
-          .eq("stripe_payment_intent_id", piId);
+          .update({
+            stripe_payment_status: full ? "refunded" : "partially_refunded",
+            refunded_amount: refunded,
+            ...(full ? { status: "refunded" as const } : {}),
+          })
+          .eq("stripe_payment_intent_id", piId)
+          .select("id, currency")
+          .maybeSingle();
+        if (order) {
+          await supabase.from("order_events").insert({
+            order_id: order.id,
+            type: "refunded",
+            message: `${full ? "Refunded in full" : "Partly refunded"} via Stripe: ${order.currency} ${refunded.toFixed(2)}`,
+          });
+        }
       }
     }
 

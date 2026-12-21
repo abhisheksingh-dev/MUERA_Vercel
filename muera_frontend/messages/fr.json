@@ -39,7 +39,7 @@
     "privacy": "Confidentialité",
     "styleGuide": "Guide de style",
     "footerNav": "Navigation de pied de page",
-    "copyright": "fabriqué en Suisse · © {year} MUERA"
+    "copyright": "© {year} MUERA"
   },
   "home": {
     "title": "MUERA — Coupe Parfaite. Sans Complexité.",
@@ -76,7 +76,6 @@
     "ctaTitle": "Créez votre costume",
     "ctaText": "Créez votre costume personnalisé en quelques minutes.",
     "valueBadge": "Mueller Bespoke",
-    "valueBadgeSub": "fabriqué en Suisse",
     "heroImageAlt": "Homme dans un costume MUERA parfaitement ajusté",
     "valueImageAlt": "MUERA par Mueller Bespoke — étiquette intérieure du costume"
   },

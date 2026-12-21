@@ -39,7 +39,7 @@
     "privacy": "Privacy",
     "styleGuide": "Guida di stile",
     "footerNav": "Navigazione piè di pagina",
-    "copyright": "realizzato in Svizzera · © {year} MUERA"
+    "copyright": "© {year} MUERA"
   },
   "home": {
     "title": "MUERA — Vestibilità Perfetta. Senza Complessità.",
@@ -76,7 +76,6 @@
     "ctaTitle": "Crea il tuo abito",
     "ctaText": "Crea il tuo abito personalizzato in pochi minuti.",
     "valueBadge": "Mueller Bespoke",
-    "valueBadgeSub": "realizzato in Svizzera",
     "heroImageAlt": "Uomo in un abito MUERA perfettamente vestito",
     "valueImageAlt": "MUERA di Mueller Bespoke — etichetta interna dell'abito"
   },

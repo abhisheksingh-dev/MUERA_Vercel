@@ -131,9 +131,6 @@ export default function HomePage() {
             <p className="hero__sub animate-fade-up animate-delay-3">
               {t("heroSub")}
             </p>
-            <p className="hero__brand animate-fade-up animate-delay-4">
-              {commonT("mueraFull")}
-            </p>
             <div className="hero__ctas animate-fade-up animate-delay-5">
               <Link href="/configurator" className="btn btn--primary-light" id="hero-cta-primary">
                 {t("heroCtaPrimary")}
@@ -210,7 +207,6 @@ export default function HomePage() {
               />
               <div className="value-img-badge">
                 {t("valueBadge")}
-                <span>{t("valueBadgeSub")}</span>
               </div>
             </div>
           </div>

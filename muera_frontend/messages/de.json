@@ -39,7 +39,7 @@
     "privacy": "Datenschutz",
     "styleGuide": "Stilguide",
     "footerNav": "Fusszeilennavigation",
-    "copyright": "hergestellt in der Schweiz · © {year} MUERA"
+    "copyright": "© {year} MUERA"
   },
   "home": {
     "title": "MUERA — Perfekte Passform. Ohne Komplexität.",
@@ -76,7 +76,6 @@
     "ctaTitle": "Starten Sie Ihren Anzug",
     "ctaText": "Erstellen Sie Ihren persönlichen Anzug in Minuten.",
     "valueBadge": "Mueller Bespoke",
-    "valueBadgeSub": "hergestellt in der Schweiz",
     "heroImageAlt": "Mann in einem perfekt sitzenden MUERA Anzug",
     "valueImageAlt": "MUERA von Mueller Bespoke — Innenetikett des Anzugs"
   },

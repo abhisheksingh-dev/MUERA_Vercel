@@ -36,7 +36,8 @@ type CartAction =
   | { type: "ADD_ITEM"; item: CartItem }
   | { type: "REMOVE_ITEM"; lineKey: string }
   | { type: "UPDATE_QTY"; lineKey: string; quantity: number }
-  | { type: "CLEAR" };
+  | { type: "CLEAR" }
+  | { type: "LOAD"; items: CartItem[] };
 
 interface CartContextValue extends CartState {
   addItem: (item: Omit<CartItem, "lineKey">) => void;
@@ -81,6 +82,10 @@ function cartReducer(state: CartState, action: CartAction): CartState {
       };
     case "CLEAR":
       return { items: [] };
+    // Replaces the cart (restore from storage or a recovery link). Idempotent, so running
+    // the restore twice — React does this in development — can't double the quantities.
+    case "LOAD":
+      return { items: action.items };
     default:
       return state;
   }
@@ -156,14 +161,11 @@ export function CartProvider({ children }: { children: ReactNode }) {
           tokenRef.current = recover;
           setCartToken(recover);
           writeToken(recover);
-          dispatch({ type: "CLEAR" });
-          for (const item of data.items as Omit<CartItem, "lineKey">[]) {
+          const items = (data.items as Omit<CartItem, "lineKey">[]).map((item) => {
             const suffix = item.customized ? `__${item.msSessionId}` : "";
-            dispatch({
-              type: "ADD_ITEM",
-              item: { ...item, lineKey: `${item.product.id}__${item.selectedColor}__${item.selectedSize}__${item.customized}${suffix}` },
-            });
-          }
+            return { ...item, lineKey: `${item.product.id}__${item.selectedColor}__${item.selectedSize}__${item.customized}${suffix}` };
+          });
+          dispatch({ type: "LOAD", items });
         })
         .catch(() => {});
     }
@@ -174,10 +176,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
         const parsed = JSON.parse(raw) as CartState;
         // Drop carts saved before the catalog moved to Supabase (numeric ids)
         parsed.items = (parsed.items ?? []).filter((i) => /^[0-9a-f-]{36}$/i.test(i.product?.id ?? ""));
-        if (parsed.items.length > 0) {
-          // Initialize state
-          parsed.items.forEach(item => dispatch({ type: "ADD_ITEM", item }));
-        }
+        if (parsed.items.length > 0) dispatch({ type: "LOAD", items: parsed.items });
       }
     } catch {
       // ignore
