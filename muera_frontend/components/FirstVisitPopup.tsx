@@ -63,9 +63,6 @@ export default function FirstVisitPopup() {
         </div>
 
         <div className="w-full md:w-1/2 px-6 gap-y-2 md:gap-y-5 py-8 md:p-14 flex flex-col justify-center text-[#F5F3EF] z-10 relative">
-          <div className="font-sans text-[10px] tracking-[0.2em] uppercase text-[#C6A96B] mb-4">
-            MUERA by Mueller Bespoke
-          </div>
           <h2 className="font-serif text-3xl md:text-4xl font-medium mb-4 leading-tight text-[#F5F3EF]">
             {t("title")}
           </h2>

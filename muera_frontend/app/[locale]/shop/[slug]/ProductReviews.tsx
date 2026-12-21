@@ -45,7 +45,7 @@ export default function ProductReviews({ productId, reviews }: { productId: stri
       setState("sent");
     } else {
       const j = await res.json().catch(() => ({}));
-      setError(j.error ?? t("error"));
+      setError(res.status === 409 ? t("errorDuplicate") : res.status === 401 ? t("signInToReview") : t("error"));
       setState("error");
     }
   }

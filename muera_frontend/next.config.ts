@@ -40,6 +40,13 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // The journal (blog) and AI assist pages are switched off; send old links to the home page.
+  async redirects() {
+    return ["blog", "blog/:slug*", "ai-assist"].flatMap((path) => [
+      { source: `/${path}`, destination: "/", permanent: false },
+      { source: `/:locale(en|fr|it)/${path}`, destination: "/:locale", permanent: false },
+    ]);
+  },
 };
 
 export default withNextIntl(nextConfig);

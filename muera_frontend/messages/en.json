@@ -1,7 +1,6 @@
 {
   "common": {
     "siteName": "MUERA",
-    "mueraBy": "MUERA by Mueller Bespoke",
     "mueraFull": "MUERA — Mueller Bespoke",
     "craftedIn": "crafted in Switzerland",
     "poweredBy": "Powered by Mirrorsize 3D Configurator · Mueller Bespoke",
@@ -11,8 +10,6 @@
     "haveAQuestion": "Have a question?",
     "contactUs": "Any questions? Contact us",
     "startConfiguration": "Start Configuration",
-    "readArticle": "Read article →",
-    "backToJournal": "← Back to Journal",
     "continueShopping": "← Continue Shopping",
     "loading": "Loading...",
     "configureAnother": "Configure Another",
@@ -22,7 +19,6 @@
   "nav": {
     "home": "Home",
     "shop": "Shop",
-    "journal": "Journal",
     "about": "About",
     "contact": "Contact",
     "configurator": "Configurator",
@@ -31,7 +27,6 @@
     "openMenu": "Open menu",
     "mueraHome": "MUERA — Home",
     "primaryNav": "Primary navigation",
-    "aiAssist": "AI Assist",
     "account": "Account"
   },
   "footer": {
@@ -43,8 +38,7 @@
   },
   "home": {
     "title": "MUERA — Perfect Fit. Without Complexity.",
-    "description": "MUERA by Mueller Bespoke. Made-to-measure suits, configured online and crafted with precision. Premium fabrics and transparent pricing.",
-    "heroEyebrow": "MUERA by Mueller Bespoke",
+    "description": "MUERA. Made-to-measure suits, configured online and crafted with precision. Premium fabrics and transparent pricing.",
     "heroTitle": "Perfect fit.<br />Without complexity.",
     "heroSub": "Made-to-measure suits, configured online and crafted with precision.",
     "heroCtaPrimary": "Create Your Suit",
@@ -77,7 +71,7 @@
     "ctaText": "Create your personalized suit in minutes.",
     "valueBadge": "Mueller Bespoke",
     "heroImageAlt": "Man in a perfectly tailored MUERA suit",
-    "valueImageAlt": "MUERA by Mueller Bespoke — suit interior label"
+    "valueImageAlt": "MUERA — suit interior label"
   },
   "shop": {
     "title": "Shop",
@@ -96,7 +90,8 @@
     "bannerLabel": "Made-to-Measure",
     "bannerTitle": "Want something truly yours?",
     "bannerText": "Skip the catalogue. Use our 3D configurator to design your suit from scratch.",
-    "bannerCta": "Open Configurator"
+    "bannerCta": "Open Configurator",
+    "filterByCategory": "Filter by category"
   },
   "product": {
     "breadcrumbShop": "Shop",
@@ -304,16 +299,6 @@
     "sendError": "Your message could not be sent. Please try again.",
     "sending": "Sending…"
   },
-  "blog": {
-    "heroLabel": "Journal",
-    "heroTitle": "Stories & Craft",
-    "heroText": "Explore our thoughts on made-to-measure tailoring, styling advice, and the philosophy behind MUERA.",
-    "readArticle": "Read article →",
-    "keepReading": "Keep Reading",
-    "backToJournal": "← Back to Journal",
-    "by": "By {author}",
-    "readTime": "{time} read"
-  },
   "configurator": {
     "title": "Configurator",
     "description": "Configure your MUERA made-to-measure suit. Choose your fabric, fit and details — then get measured and receive your perfect suit.",
@@ -353,7 +338,8 @@
     "measurements": "Measurements",
     "addToCart": "Add to Cart",
     "configureAnother": "Configure Another",
-    "errorGeneric": "An error occurred while fetching details."
+    "errorGeneric": "An error occurred while fetching details.",
+    "errorFetch": "We could not load your configuration. Please try again."
   },
   "languageSwitcher": {
     "label": "Language",
@@ -385,7 +371,8 @@
     "reviewBody": "Your review",
     "error": "Could not send your review.",
     "sending": "Sending…",
-    "submit": "Submit review"
+    "submit": "Submit review",
+    "errorDuplicate": "You have already reviewed this product."
   },
   "account": {
     "label": "My account",

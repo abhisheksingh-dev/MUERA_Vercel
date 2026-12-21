@@ -1,7 +1,6 @@
 {
   "common": {
     "siteName": "MUERA",
-    "mueraBy": "MUERA di Mueller Bespoke",
     "mueraFull": "MUERA — Mueller Bespoke",
     "craftedIn": "realizzato in Svizzera",
     "poweredBy": "Alimentato da Mirrorsize 3D Configurator · Mueller Bespoke",
@@ -11,8 +10,6 @@
     "haveAQuestion": "Hai una domanda?",
     "contactUs": "Domande? Contattaci",
     "startConfiguration": "Avvia configurazione",
-    "readArticle": "Leggi l'articolo →",
-    "backToJournal": "← Torna al Journal",
     "continueShopping": "← Continua lo shopping",
     "loading": "Caricamento...",
     "configureAnother": "Configura un altro",
@@ -22,7 +19,6 @@
   "nav": {
     "home": "Home",
     "shop": "Negozio",
-    "journal": "Journal",
     "about": "Chi siamo",
     "contact": "Contatti",
     "configurator": "Configuratore",
@@ -31,7 +27,6 @@
     "openMenu": "Apri menu",
     "mueraHome": "MUERA — Home",
     "primaryNav": "Navigazione principale",
-    "aiAssist": "AI Assist",
     "account": "Account"
   },
   "footer": {
@@ -43,8 +38,7 @@
   },
   "home": {
     "title": "MUERA — Vestibilità Perfetta. Senza Complessità.",
-    "description": "MUERA di Mueller Bespoke. Abiti su misura, configurati online e realizzati con precisione. Tessuti premium e prezzi trasparenti.",
-    "heroEyebrow": "MUERA di Mueller Bespoke",
+    "description": "MUERA. Abiti su misura, configurati online e realizzati con precisione. Tessuti premium e prezzi trasparenti.",
     "heroTitle": "Vestibilità perfetta.<br />Senza complessità.",
     "heroSub": "Abiti su misura, configurati online e realizzati con precisione.",
     "heroCtaPrimary": "Crea il tuo abito",
@@ -77,7 +71,7 @@
     "ctaText": "Crea il tuo abito personalizzato in pochi minuti.",
     "valueBadge": "Mueller Bespoke",
     "heroImageAlt": "Uomo in un abito MUERA perfettamente vestito",
-    "valueImageAlt": "MUERA di Mueller Bespoke — etichetta interna dell'abito"
+    "valueImageAlt": "MUERA — etichetta interna dell'abito"
   },
   "shop": {
     "title": "Negozio",
@@ -96,7 +90,8 @@
     "bannerLabel": "Su misura",
     "bannerTitle": "Vuoi qualcosa di veramente tuo?",
     "bannerText": "Salta il catalogo. Usa il nostro configuratore 3D per progettare il tuo abito da zero.",
-    "bannerCta": "Apri il configuratore"
+    "bannerCta": "Apri il configuratore",
+    "filterByCategory": "Filtra per categoria"
   },
   "product": {
     "breadcrumbShop": "Negozio",
@@ -304,16 +299,6 @@
     "sendError": "Impossibile inviare il messaggio. Riprova.",
     "sending": "Invio…"
   },
-  "blog": {
-    "heroLabel": "Journal",
-    "heroTitle": "Storie & Artigianato",
-    "heroText": "Esplora i nostri pensieri sulla sartoria su misura, consigli di stile e la filosofia dietro MUERA.",
-    "readArticle": "Leggi l'articolo →",
-    "keepReading": "Continua a leggere",
-    "backToJournal": "← Torna al Journal",
-    "by": "Di {author}",
-    "readTime": "{time} di lettura"
-  },
   "configurator": {
     "title": "Configuratore",
     "description": "Configura il tuo abito su misura MUERA. Scegli tessuto, vestibilità e dettagli — poi fatti misurare e ricevi il tuo abito perfetto.",
@@ -353,7 +338,8 @@
     "measurements": "Misure",
     "addToCart": "Aggiungi al carrello",
     "configureAnother": "Configura un altro",
-    "errorGeneric": "Si è verificato un errore durante il recupero dei dettagli."
+    "errorGeneric": "Si è verificato un errore durante il recupero dei dettagli.",
+    "errorFetch": "Impossibile caricare la tua configurazione. Riprova."
   },
   "languageSwitcher": {
     "label": "Lingua",
@@ -385,7 +371,8 @@
     "reviewBody": "La tua recensione",
     "error": "Impossibile inviare la recensione.",
     "sending": "Invio…",
-    "submit": "Invia recensione"
+    "submit": "Invia recensione",
+    "errorDuplicate": "Hai già recensito questo prodotto."
   },
   "account": {
     "label": "Il mio account",

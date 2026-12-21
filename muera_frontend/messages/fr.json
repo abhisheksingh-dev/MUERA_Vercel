@@ -1,7 +1,6 @@
 {
   "common": {
     "siteName": "MUERA",
-    "mueraBy": "MUERA par Mueller Bespoke",
     "mueraFull": "MUERA — Mueller Bespoke",
     "craftedIn": "fabriqué en Suisse",
     "poweredBy": "Propulsé par Mirrorsize 3D Configurator · Mueller Bespoke",
@@ -11,8 +10,6 @@
     "haveAQuestion": "Une question ?",
     "contactUs": "Des questions ? Contactez-nous",
     "startConfiguration": "Démarrer la configuration",
-    "readArticle": "Lire l'article →",
-    "backToJournal": "← Retour au Journal",
     "continueShopping": "← Continuer mes achats",
     "loading": "Chargement...",
     "configureAnother": "Configurer un autre",
@@ -22,7 +19,6 @@
   "nav": {
     "home": "Accueil",
     "shop": "Boutique",
-    "journal": "Journal",
     "about": "À propos",
     "contact": "Contact",
     "configurator": "Configurateur",
@@ -31,7 +27,6 @@
     "openMenu": "Ouvrir le menu",
     "mueraHome": "MUERA — Accueil",
     "primaryNav": "Navigation principale",
-    "aiAssist": "AI Assist",
     "account": "Compte"
   },
   "footer": {
@@ -43,8 +38,7 @@
   },
   "home": {
     "title": "MUERA — Coupe Parfaite. Sans Complexité.",
-    "description": "MUERA par Mueller Bespoke. Costumes sur mesure, configurés en ligne et confectionnés avec précision. Tissus haut de gamme et prix transparents.",
-    "heroEyebrow": "MUERA par Mueller Bespoke",
+    "description": "MUERA. Costumes sur mesure, configurés en ligne et confectionnés avec précision. Tissus haut de gamme et prix transparents.",
     "heroTitle": "Coupe parfaite.<br />Sans complexité.",
     "heroSub": "Costumes sur mesure, configurés en ligne et confectionnés avec précision.",
     "heroCtaPrimary": "Créer votre costume",
@@ -77,7 +71,7 @@
     "ctaText": "Créez votre costume personnalisé en quelques minutes.",
     "valueBadge": "Mueller Bespoke",
     "heroImageAlt": "Homme dans un costume MUERA parfaitement ajusté",
-    "valueImageAlt": "MUERA par Mueller Bespoke — étiquette intérieure du costume"
+    "valueImageAlt": "MUERA — étiquette intérieure du costume"
   },
   "shop": {
     "title": "Boutique",
@@ -96,7 +90,8 @@
     "bannerLabel": "Sur mesure",
     "bannerTitle": "Envie de quelque chose de vraiment unique ?",
     "bannerText": "Sautez le catalogue. Utilisez notre configurateur 3D pour concevoir votre costume from scratch.",
-    "bannerCta": "Ouvrir le configurateur"
+    "bannerCta": "Ouvrir le configurateur",
+    "filterByCategory": "Filtrer par catégorie"
   },
   "product": {
     "breadcrumbShop": "Boutique",
@@ -304,16 +299,6 @@
     "sendError": "Votre message n’a pas pu être envoyé. Veuillez réessayer.",
     "sending": "Envoi…"
   },
-  "blog": {
-    "heroLabel": "Journal",
-    "heroTitle": "Histoires & Artisanat",
-    "heroText": "Explorez nos réflexions sur la couture sur mesure, les conseils de style et la philosophie derrière MUERA.",
-    "readArticle": "Lire l'article →",
-    "keepReading": "Continuer la lecture",
-    "backToJournal": "← Retour au Journal",
-    "by": "Par {author}",
-    "readTime": "{time} de lecture"
-  },
   "configurator": {
     "title": "Configurateur",
     "description": "Configurez votre costume sur mesure MUERA. Choisissez votre tissu, coupe et détails — puis faites-vous mesurer et recevez votre costume parfait.",
@@ -353,7 +338,8 @@
     "measurements": "Mesures",
     "addToCart": "Ajouter au panier",
     "configureAnother": "Configurer un autre",
-    "errorGeneric": "Une erreur s'est produite lors de la récupération des détails."
+    "errorGeneric": "Une erreur s'est produite lors de la récupération des détails.",
+    "errorFetch": "Impossible de charger votre configuration. Veuillez réessayer."
   },
   "languageSwitcher": {
     "label": "Langue",
@@ -385,7 +371,8 @@
     "reviewBody": "Votre avis",
     "error": "Impossible d’envoyer votre avis.",
     "sending": "Envoi…",
-    "submit": "Publier l’avis"
+    "submit": "Publier l’avis",
+    "errorDuplicate": "Vous avez déjà évalué ce produit."
   },
   "account": {
     "label": "Mon compte",

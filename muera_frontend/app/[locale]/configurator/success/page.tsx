@@ -39,10 +39,10 @@ function SuccessContent() {
         if (res.ok) {
           setData({ ...result.session, productName: result.product?.name, price: result.price });
         } else {
-          setError(result.error || "Failed to fetch details.");
+          setError(t("errorFetch"));
         }
       } catch {
-        setError("An error occurred while fetching details.");
+        setError(t("errorFetch"));
       } finally {
         setLoading(false);
       }
