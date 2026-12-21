@@ -60,7 +60,7 @@ export async function generateMetadata({
     openGraph: {
       title: t("title"),
       description: t("description"),
-      url: "https://muera.ch",
+      url: "https://www.muera.ch",
       siteName: "MUERA",
       locale: locale === "de" ? "de_CH" : locale === "fr" ? "fr_CH" : locale === "it" ? "it_CH" : "en_CH",
       type: "website",
@@ -71,7 +71,7 @@ export async function generateMetadata({
       description: "Perfect fit. Without complexity.",
     },
     robots: { index: true, follow: true },
-    metadataBase: new URL("https://muera.ch"),
+    metadataBase: new URL("https://www.muera.ch"),
   };
 }
 

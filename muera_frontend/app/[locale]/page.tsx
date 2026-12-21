@@ -122,9 +122,6 @@ export default function HomePage() {
 
         <div className="container" style={{ width: "100%" }}>
           <div className="hero__content">
-            <p className="hero__eyebrow animate-fade-up animate-delay-1">
-              {t("heroEyebrow")}
-            </p>
             <h1 className="hero__title animate-fade-up animate-delay-2"
               dangerouslySetInnerHTML={{ __html: t.raw("heroTitle") }}
             />

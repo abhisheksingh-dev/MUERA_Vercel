@@ -1,7 +1,6 @@
 {
   "common": {
     "siteName": "MUERA",
-    "mueraBy": "MUERA von Mueller Bespoke",
     "mueraFull": "MUERA — Mueller Bespoke",
     "craftedIn": "hergestellt in der Schweiz",
     "poweredBy": "Unterstützt durch Mirrorsize 3D Configurator · Mueller Bespoke",
@@ -11,8 +10,6 @@
     "haveAQuestion": "Fragen?",
     "contactUs": "Fragen? Kontaktieren Sie uns",
     "startConfiguration": "Konfiguration starten",
-    "readArticle": "Artikel lesen →",
-    "backToJournal": "← Zurück zum Journal",
     "continueShopping": "← Weiter einkaufen",
     "loading": "Wird geladen...",
     "configureAnother": "Weiteren konfigurieren",
@@ -22,7 +19,6 @@
   "nav": {
     "home": "Startseite",
     "shop": "Shop",
-    "journal": "Journal",
     "about": "Über uns",
     "contact": "Kontakt",
     "configurator": "Konfigurator",
@@ -31,7 +27,6 @@
     "openMenu": "Menü öffnen",
     "mueraHome": "MUERA — Startseite",
     "primaryNav": "Hauptnavigation",
-    "aiAssist": "AI Assist",
     "account": "Konto"
   },
   "footer": {
@@ -43,8 +38,7 @@
   },
   "home": {
     "title": "MUERA — Perfekte Passform. Ohne Komplexität.",
-    "description": "MUERA von Mueller Bespoke. Massgeschneiderte Anzüge, online konfiguriert und mit Präzision gefertigt. Hochwertigste Stoffe und transparente Preise.",
-    "heroEyebrow": "MUERA von Mueller Bespoke",
+    "description": "MUERA. Massgeschneiderte Anzüge, online konfiguriert und mit Präzision gefertigt. Hochwertigste Stoffe und transparente Preise.",
     "heroTitle": "Perfekte Passform.<br />Ohne Komplexität.",
     "heroSub": "Massgeschneiderte Anzüge, online konfiguriert und mit Präzision gefertigt.",
     "heroCtaPrimary": "Anzug erstellen",
@@ -77,7 +71,7 @@
     "ctaText": "Erstellen Sie Ihren persönlichen Anzug in Minuten.",
     "valueBadge": "Mueller Bespoke",
     "heroImageAlt": "Mann in einem perfekt sitzenden MUERA Anzug",
-    "valueImageAlt": "MUERA von Mueller Bespoke — Innenetikett des Anzugs"
+    "valueImageAlt": "MUERA — Innenetikett des Anzugs"
   },
   "shop": {
     "title": "Shop",
@@ -96,7 +90,8 @@
     "bannerLabel": "Massgeschneidert",
     "bannerTitle": "Etwas ganz Eigenes?",
     "bannerText": "Überspringen Sie den Katalog. Nutzen Sie unseren 3D-Konfigurator, um Ihren Anzug von Grund auf zu gestalten.",
-    "bannerCta": "Konfigurator öffnen"
+    "bannerCta": "Konfigurator öffnen",
+    "filterByCategory": "Nach Kategorie filtern"
   },
   "product": {
     "breadcrumbShop": "Shop",
@@ -304,16 +299,6 @@
     "sendError": "Ihre Nachricht konnte nicht gesendet werden. Bitte erneut versuchen.",
     "sending": "Wird gesendet…"
   },
-  "blog": {
-    "heroLabel": "Journal",
-    "heroTitle": "Geschichten & Handwerk",
-    "heroText": "Entdecken Sie unsere Gedanken zur Massschneiderei, Styling-Tipps und die Philosophie hinter MUERA.",
-    "readArticle": "Artikel lesen →",
-    "keepReading": "Weiterlesen",
-    "backToJournal": "← Zurück zum Journal",
-    "by": "Von {author}",
-    "readTime": "{time} Lesezeit"
-  },
   "configurator": {
     "title": "Konfigurator",
     "description": "Konfigurieren Sie Ihren MUERA-Massanzug. Wählen Sie Stoff, Passform und Details — dann lassen Sie sich vermessen und erhalten Sie Ihren perfekten Anzug.",
@@ -353,7 +338,8 @@
     "measurements": "Masse",
     "addToCart": "In den Warenkorb",
     "configureAnother": "Weiteren konfigurieren",
-    "errorGeneric": "Beim Abrufen der Details ist ein Fehler aufgetreten."
+    "errorGeneric": "Beim Abrufen der Details ist ein Fehler aufgetreten.",
+    "errorFetch": "Ihre Konfiguration konnte nicht geladen werden. Bitte versuchen Sie es erneut."
   },
   "languageSwitcher": {
     "label": "Sprache",
@@ -385,7 +371,8 @@
     "reviewBody": "Ihre Bewertung",
     "error": "Bewertung konnte nicht gesendet werden.",
     "sending": "Wird gesendet…",
-    "submit": "Bewertung absenden"
+    "submit": "Bewertung absenden",
+    "errorDuplicate": "Sie haben dieses Produkt bereits bewertet."
   },
   "account": {
     "label": "Mein Konto",

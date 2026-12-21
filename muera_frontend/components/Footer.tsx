@@ -3,7 +3,6 @@ import { Link } from "@/i18n/navigation";
 
 const FOOTER_LINKS = [
   { labelKey: "shop", ns: "nav" as const, href: "/shop" },
-  { labelKey: "journal", ns: "nav" as const, href: "/blog" },
   { labelKey: "about", ns: "nav" as const, href: "/about" },
   { labelKey: "contact", ns: "nav" as const, href: "/contact" },
   { labelKey: "configurator", ns: "nav" as const, href: "/configurator" },

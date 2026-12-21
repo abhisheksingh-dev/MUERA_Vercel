@@ -42,7 +42,7 @@ export default function ShopClient({
       <section className="section" style={{ background: "var(--color-off-white)", paddingTop: "3rem" }} aria-label={t("heroTitle")}>
         <div className="container">
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "1rem" }}>
-            <div className="category-filter" role="group" aria-label="Filter by category">
+            <div className="category-filter" role="group" aria-label={t("filterByCategory")}>
               {CATEGORIES.map(({ value, label }) => (
                 <button
                   key={value}

@@ -44,10 +44,8 @@ export default function Navigation() {
   const NAV_LINKS = [
     { label: t("home"), href: "/" },
     { label: t("shop"), href: "/shop" },
-    { label: t("journal"), href: "/blog" },
     { label: t("about"), href: "/about" },
     { label: t("contact"), href: "/contact" },
-    { label: t("aiAssist") || "AI Assist", href: "/ai-assist" },
     { label: t("configurator"), href: "/configurator" },
   ];
 
